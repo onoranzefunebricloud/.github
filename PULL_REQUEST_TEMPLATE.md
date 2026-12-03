@@ -25,11 +25,7 @@ Linear/GitHub ticket:
 Scrivi per il team della startup, soprattutto operatori CS e Sales: outcome, flusso operativo e impatto cliente/operatore, non dettagli tecnici.
 Non inserire link a PR o Linear: vengono aggiunti automaticamente.
 Mission Control registra questo testo per ogni PR mergiata: lo usano gli agenti, anche nelle risposte ai clienti.
-Spunta la checkbox se questa PR va annunciata: le regole di Mission Control la pubblicano su Slack dopo il deploy in produzione.
-Se presente, `Video demo` viene pubblicato insieme al testo.
-Lascia non spuntato quando l'annuncio sarebbe rumore. -->
-
-- [ ] Pubblica changelog su Slack
+Se presente, `Video demo` viene registrato insieme al testo. -->
 
 Video demo:
 
